@@ -1,0 +1,12 @@
+step,rows_before,rows_after,rows_removed,note
+load_merged,29298,29298,0,17 columns
+fix_types_and_text,29298,29298,0,
+drop_missing_key_fields,29298,29298,0,includes usdprice
+drop_nonpositive_price,29298,29298,0,KES and USD price > 0
+keep_kes_only,29298,29298,0,
+drop_exact_duplicates,29298,29298,0,
+drop_key_duplicates,29298,29298,0,
+fix_location,29298,29298,0,68 rows imputed (Hola)
+split_fuel,29298,29097,201,201 fuel rows saved to fuel_prices.csv
+flag_outliers,29097,29097,0,"series 297, cross 45, either 335"
+market_coverage,29097,29097,0,30 of 227 markets are core
