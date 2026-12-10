@@ -1,6 +1,6 @@
 # Recommendations: Kenya Staple Food Price Analysis
 
-These recommendations follow from the results in [FINDINGS.md](FINDINGS.md). They are based on patterns in the data, not on proven causes, and each one notes how strong the evidence is.
+These recommendations follow from the results in [findings.md](findings.md). They are based on patterns in the data, not on proven causes, and each one notes how strong the evidence is.
 
 ## For households, traders and small businesses
 

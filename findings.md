@@ -4,7 +4,7 @@ All prices are in Kenya shillings per kg unless stated, and are **not adjusted f
 
 ## Summary
 
-1. **Prices keep rising.** Every staple with enough data got more expensive. Over about 20 years maize rose roughly 2.5 times, beans 2.8 times and wholesale potatoes over 5 times.
+1. **Prices keep rising.** Every staple with enough data got more expensive. Over about 20 years maize rose roughly 2.5 times, beans 2.8 times and wholesale potatoes over 5 times. 2025 was an exception: most staples were cheaper than in 2024, though the size of the fall depends on the method (see section 2).
 2. **Only potatoes have a strong seasonal pattern.** Cheapest in July, dearest in April, with a swing of about 30 points around the yearly average.
 3. **Where you live matters less than what you buy.** Most regions sit within a few percent of the national median. The clear exceptions are refugee-camp areas (about 9% higher) and, to a smaller degree, markets far from Nairobi.
 4. **Retail costs much more than wholesale** for maize, beans and potatoes, though the like-for-like sample is small.
@@ -48,6 +48,21 @@ First and last yearly median price (years with at least 6 months of data), main 
 - Maize flour, wheat flour, sugar and salt only have data from 2021, so their growth rates cover five years, not twenty. Compare them with the 20-year staples with care.
 - The two growth measures differ because one uses only the first and last year and the other fits a line through all months. Where they disagree a lot (potatoes), the endpoints are probably unusual.
 - The implied exchange rate went from about 72 shillings per US dollar in 2006 to about 129 in 2025. Part of the rise in shilling prices probably reflects a weaker shilling, but this was not tested.
+
+### Latest year: 2025 compared with 2024
+
+Most staples were cheaper in 2025 than in 2024, but the size of the fall depends on how it is measured. 2026 is left out because the year is incomplete.
+
+| Method | Median change, 2025 vs 2024 |
+|---|---|
+| All markets, all staple series (11) | -5.8% |
+| Only series with at least 5 markets in both years (10) | -7.0% |
+| Only markets that reported in both years (11) | -2.5% |
+
+- 7 of the 11 staple series (product and price type) were lower in 2025, using either the all-markets or the same-markets method.
+- Part of the apparent fall comes from changes in which markets reported. Retail maize falls 13.3% using all markets but only 2.5% using the same markets. Retail wheat flour falls 12.0% against 5.9%.
+- Retail rice is the clearest fall (-14.0% under both methods).
+- Wholesale maize (+25.0%) and retail sorghum (+33.3%) rose most. Wholesale maize was reported by 8 markets in 2024 but only 4 in 2025, so its rise cannot be trusted. Retail sorghum had 10 markets in 2024 and 12 in 2025, so it is more reliable but still a small base.
 
 ## 3. Seasonality
 
@@ -206,3 +221,22 @@ Sugar, maize flour and wheat flour each rest on only 12 markets, mostly with dat
 - Patterns only, not causes.
 - Some conclusions rest on few markets or few years (flagged above).
 - Many prices are in current shillings, so rising prices partly reflect general inflation.
+
+- **Fuel prices could not be used.** The available fuel price data covers
+  Nairobi only (retail, July 2014 to December 2020), so it cannot show whether
+  fuel costs affect food prices across Kenya, or in recent years. A fuel vs food
+  chart would only describe one city over five years and could be misread as a
+  national finding, so it was left out of the dashboard.
+    - **Next step:** add fuel prices for other major towns and for 2021 onward
+  (for example from the energy regulator's monthly pump price reviews) and test
+  whether fuel costs are associated with regional food prices, allowing for
+  inflation.
+
+- **Uneven market coverage.** The number of markets reporting prices varies
+  over time and between commodities, so some months have no record for some
+  commodities. These appear as gaps in the charts and were not filled in.
+- **Retail vs wholesale gap.** Retail and wholesale prices may come from
+  different markets, so the markup chart shows a typical gap between the two,
+  not a single trader's margin. Wholesale prices are converted to per-kg using
+  the recorded sack size, and Kale's gap in particular should be read as
+  indicative.
