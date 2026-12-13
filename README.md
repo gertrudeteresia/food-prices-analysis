@@ -60,7 +60,10 @@ Only 30 of the 227 markets have 36 or more months of data. These are called **co
 
 Outliers (335 rows, 1.15%) are **flagged, not deleted**, and are left out of the price analysis.
 
-**Dashboard: `kenya_staple_food_price_analysis` (Tableau Public)**
+**Dashboard: `kenya_staple_food_price_analysis` ( https://public.tableau.com/views/kenya_staple_food_price_analysis/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+
+ ![dashboard](<reports/figures/Dashboard .png>)
+
 - Built on the cleaned food price file and the county boundary file
 - Uses a Commodity Select and a Pricetype Select control, so the map and trend chart follow the staple the reader chooses
 - Counties with no price records stay on the map and are shown in grey, so the map always looks complete
@@ -190,3 +193,5 @@ Python, pandas, NumPy, Matplotlib, Seaborn, SciPy, Jupyter, Tableau Public.
 [![GitHub](https://img.shields.io/badge/GitHub-gertrudeteresia-181717?logo=github&logoColor=white)](https://github.com/gertrudeteresia)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gertrude%20Teresia-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gertrude-teresia-52b431237)
+
+[![Tableau Dashboard](https://img.shields.io/badge/Tableau-View%20Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/gertrude.teresia)
