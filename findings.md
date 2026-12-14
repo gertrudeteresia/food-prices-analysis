@@ -27,7 +27,7 @@ Median price across the cleaned data (outliers removed):
 
 Maize is the most reported product (4,358 rows) and is also among the cheapest per kg.
 
-
+On the dashboard, the staple ranking uses retail prices with outliers excluded. On that view sugar is the priciest staple (KES 154/kg), salt the cheapest (KES 50/kg), and the average of the staples' median prices is about KES 97/kg. These figures can differ from the table above, which covers every product in the data and uses each product's overall median.
 
 ## 2. Long-run trends
 
@@ -47,6 +47,7 @@ First and last yearly median price (years with at least 6 months of data), main 
 - Potatoes and sorghum rose fastest over the long run, though from a low starting price.
 - Maize flour, wheat flour, sugar and salt only have data from 2021, so their growth rates cover five years, not twenty. Compare them with the 20-year staples with care.
 - The two growth measures differ because one uses only the first and last year and the other fits a line through all months. Where they disagree a lot (potatoes), the endpoints are probably unusual.
+- **Rice is not in this table.** Rice is recorded under three variants: rice (aromatic) with 1,079 rows, rice with 759 rows and rice (imported, Pakistan) with 20 rows. Of these 1,858 rows, 1,576 are retail and 282 are wholesale. Rice is left out because it did not meet the 36+ months of data requirement used to define the core markets for trends. Splitting it across variants spreads its records thinner, and the Pakistan variant is too thin to trend anyway. Rice does appear in the 2025 comparison below (retail rice, -14.0%), and the variants should not be merged, because their prices differ a lot.
 - The implied exchange rate went from about 72 shillings per US dollar in 2006 to about 129 in 2025. Part of the rise in shilling prices probably reflects a weaker shilling, but this was not tested.
 
 ### Latest year: 2025 compared with 2024
@@ -63,6 +64,8 @@ Most staples were cheaper in 2025 than in 2024, but the size of the fall depends
 - Part of the apparent fall comes from changes in which markets reported. Retail maize falls 13.3% using all markets but only 2.5% using the same markets. Retail wheat flour falls 12.0% against 5.9%.
 - Retail rice is the clearest fall (-14.0% under both methods).
 - Wholesale maize (+25.0%) and retail sorghum (+33.3%) rose most. Wholesale maize was reported by 8 markets in 2024 but only 4 in 2025, so its rise cannot be trusted. Retail sorghum had 10 markets in 2024 and 12 in 2025, so it is more reliable but still a small base.
+
+**Dashboard figure.** The dashboard's Annual Price Change card reports the median change separately for retail series (about −9.4%) and wholesale series (about −4.9%). These are not directly comparable with the table above, which pools both price types. Both point the same way: most staples were cheaper in 2025, and the exact size of the fall should be read as indicative.
 
 ## 3. Seasonality
 
@@ -82,6 +85,7 @@ The seasonal swing is the gap between the dearest and cheapest month, in points 
 - Potatoes are the one product where timing clearly matters.
 - Maize shows the textbook pattern of dearer prices late in the year, but the pattern is not consistent enough across years to count on it.
 - Staples with only 5 years of data cannot support firm seasonal conclusions.
+- The dashboard heatmap shows monthly price differences by staple. For potatoes it shows the same shape (dearest around April, cheapest in July to August), but its exact percentages depend on the price type selected, so use the table above for the wholesale potato figures.
 
 ## 4. Regions and counties
 
@@ -156,6 +160,7 @@ Only 11 products have both price types, and few markets report both at the same 
 - Retail is clearly dearer than wholesale for maize and potatoes in both comparisons.
 - Figures based on fewer than about 10 months (kale, cowpeas, rice) are too thin to rely on.
 - Simply comparing all retail with all wholesale prices (for example, beans +107%) gives much larger gaps. That method mixes different markets and is overstated, so use the matched figures instead.
+- The dashboard's retail vs wholesale chart averages prices by month across markets, so its percentages (for example kale 204%, maize (white, dry) 75%, aromatic rice −16%) differ from both methods above. Retail is dearer in six of the seven commodities it shows; aromatic rice is the exception. Kale's gap is far above the others and should be read as indicative.
 
 ## 7. Price shocks
 
@@ -183,7 +188,6 @@ Largest product shocks:
 Using one value per market (149 markets), prices rise slightly with distance:
 
 - About **+1.6% per 100 km from Nairobi** (clear effect).
-
 - About **+0.5% per 100 km from Mombasa** (weak effect).
 - Distance explains about a quarter of the differences between markets (R² = 0.26).
 - Results are unchanged when the one market with estimated coordinates is dropped.
@@ -205,6 +209,7 @@ Sugar, maize flour and wheat flour each rest on only 12 markets, mostly with dat
 - 335 rows (1.15%) are flagged as outliers. They cluster in 2021 (3% of that year's rows) and in a few markets such as IFO (Dadaab) sorghum and Kakuma salt.
 - 34% of prices are aggregates, and 68 rows (0.2%) have estimated coordinates.
 - Coverage grows sharply from 2021, when many new markets, including camp areas, start reporting. This makes early and late years less comparable, which is why the core markets are used for trends.
+- Rice is recorded under three product names (aromatic, standard and imported from Pakistan), so it is split into separate groups in the analysis.
 - Some markets appear under two IDs with similar names (for example Garissa, Hola, Lodwar). They are kept separate for now and should be reviewed.
 - Kitengela (Kajiado) is recorded under the Nairobi region and county. Worth checking against the source.
 
@@ -213,7 +218,7 @@ Sugar, maize flour and wheat flour each rest on only 12 markets, mostly with dat
 - Market integration (do prices in different markets move together?)
 - Formal camp versus non-camp test over time
 - Fuel prices leading food prices (only 201 fuel rows are available, so this will be limited)
-- Rice in the trend table (rice is in the staples list but missing from the results)
+- Rice in the trend table (rice is in the staples list but did not meet the 36+ months of data requirement for core markets, so it is missing from the results)
 - Inflation-adjusted prices
 
 ## Limitations
@@ -221,22 +226,8 @@ Sugar, maize flour and wheat flour each rest on only 12 markets, mostly with dat
 - Patterns only, not causes.
 - Some conclusions rest on few markets or few years (flagged above).
 - Many prices are in current shillings, so rising prices partly reflect general inflation.
-
-- **Fuel prices could not be used.** The available fuel price data covers
-  Nairobi only (retail, July 2014 to December 2020), so it cannot show whether
-  fuel costs affect food prices across Kenya, or in recent years. A fuel vs food
-  chart would only describe one city over five years and could be misread as a
-  national finding, so it was left out of the dashboard.
-    - **Next step:** add fuel prices for other major towns and for 2021 onward
-  (for example from the energy regulator's monthly pump price reviews) and test
-  whether fuel costs are associated with regional food prices, allowing for
-  inflation.
-
-- **Uneven market coverage.** The number of markets reporting prices varies
-  over time and between commodities, so some months have no record for some
-  commodities. These appear as gaps in the charts and were not filled in.
-- **Retail vs wholesale gap.** Retail and wholesale prices may come from
-  different markets, so the markup chart shows a typical gap between the two,
-  not a single trader's margin. Wholesale prices are converted to per-kg using
-  the recorded sack size, and Kale's gap in particular should be read as
-  indicative.
+- **Dashboard versus notebooks.** The dashboard's headline figures use retail prices with outliers excluded, while the notebooks analyse each product in its most common price type (for example, potatoes in wholesale). Some figures, such as the 2025 price change, therefore differ between the two. Both are reported above.
+- **Fuel prices could not be used.** The available fuel price data covers Nairobi only (retail, July 2014 to December 2020), so it cannot show whether fuel costs affect food prices across Kenya, or in recent years. A fuel vs food chart would only describe one city over five years and could be misread as a national finding, so it was left out of the dashboard.
+  - **Next step:** add fuel prices for other major towns and for 2021 onward (for example from the energy regulator's monthly pump price reviews) and test whether fuel costs are associated with regional food prices, allowing for inflation.
+- **Uneven market coverage.** The number of markets reporting prices varies over time and between commodities, so some months have no record for some commodities. These appear as gaps in the charts and were not filled in.
+- **Retail vs wholesale gap.** Retail and wholesale prices may come from different markets, so the markup chart shows a typical gap between the two, not a single trader's margin. Wholesale prices are converted to per-kg using the recorded sack size, and Kale's gap in particular should be read as indicative.
